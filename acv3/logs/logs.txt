@@ -1,0 +1,27 @@
+----
+instance: ReplicatedFirst.Actor
+class: Actor
+----
+instance: ReplicatedFirst.Actor.LocalScript
+class: Script
+bytecode pcall: true
+saved bytecode: rf_output/bytecode/ReplicatedFirst.Actor.LocalScript.txt
+saved source: rf_output/source/ReplicatedFirst.Actor.LocalScript.lua
+----
+instance: ReplicatedFirst.LocalScript
+class: Script
+bytecode pcall: true
+saved bytecode: rf_output/bytecode/ReplicatedFirst.LocalScript.txt
+saved source: rf_output/source/ReplicatedFirst.LocalScript.lua
+----
+instance: ReplicatedFirst..Core.Anti
+class: Script
+bytecode pcall: true
+saved bytecode: rf_output/bytecode/ReplicatedFirst..Core.Anti.txt
+saved source: rf_output/source/ReplicatedFirst..Core.Anti.lua
+----
+instance: ReplicatedFirst.BoxHandleAdornment
+class: BoxHandleAdornment
+----
+instance: ReplicatedFirst.ConeHandleAdornment
+class: ConeHandleAdornment

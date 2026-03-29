@@ -1,0 +1,6 @@
+ReplicatedFirst.Actor
+ReplicatedFirst.Actor.LocalScript
+ReplicatedFirst.LocalScript
+ReplicatedFirst..Core.Anti
+ReplicatedFirst.BoxHandleAdornment
+ReplicatedFirst.ConeHandleAdornment
